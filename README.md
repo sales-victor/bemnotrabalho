@@ -1,25 +1,16 @@
-# Bem no trabalho
+# React + Vite
 
- O Bem no Trabalho propõe a criação de uma plataforma digital segura, sigilosa e humanizada
-para acolher mulheres vítimas de discriminação, assédio e violência de gênero no ambiente
-laboral. A solução integra, em um só espaço, orientação sobre direitos trabalhistas e legais, apoio
-psicológico e jurídico por meio de parcerias, mentorias e capacitação para reinserção profissional,
-além de um chat seguro para troca de experiências entre mulheres. O diferencial está em
-unir tecnologia e empatia, oferecendo não apenas um canal de denúncia, mas também caminhos
-concretos para reconstrução de carreiras e fortalecimento coletivo. Para as empresas, a
-plataforma atua como ferramenta de compliance, diversidade e inclusão, reduzindo riscos legais e
-fortalecendo sua imagem institucional. Dessa forma, cada mulher acolhida representa uma vida
-reerguida, uma carreira preservada e um avanço rumo a ambientes de trabalho mais justos,
-saudáveis e alinhados aos ODS da ONU.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+Currently, two official plugins are available:
 
-[Link](https://bemtrabalho-a34xxu.manus.space/)
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
+## React Compiler
 
-## Integrantes
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-* Bianca Oliveira da Silva
-* Camila Barros Vieira
-* Maria Clara Dutra Delgado
-* Ana Maria Alves Onerio
-* Fernanda Fonseca Ribeiro Bertoldo
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
